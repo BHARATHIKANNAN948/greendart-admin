@@ -1,0 +1,25 @@
+.dnf-header-no {
+    font-size: 60px;
+    /* #4fa3ff, #09d813 */
+    margin-bottom: 0px;
+}
+
+.dnf-header {
+    font-size: 25px;
+    font-weight: 600;
+    background: linear-gradient(to left, #4fa3ff, #09d813);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.dnf-para{
+    color: gray;
+}
+
+.dnf-button{
+    border: 0;
+     background: linear-gradient(to left, #4fa3ff, #09d813);
+     padding: 5px 30px;
+     border-radius: 10px;
+     font-size: 15px;
+}
